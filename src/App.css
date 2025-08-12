@@ -1,0 +1,11 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  /* Use the light champagne color from the palette for the background */
+  background-color: #F7E6CA; 
+}
